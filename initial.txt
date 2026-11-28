@@ -1,1 +1,2 @@
 This is my first Git and GitHub practical
+This change was made inside my cloned repository.
